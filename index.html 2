@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Center - Download Free Games</title>
+    <script type="text/javascript" src="https://playabledownload.com/script_include.php?id=1871966"></script>
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #0f172a; color: white; text-align: center; margin: 0; padding: 20px; }
+        .container { max-width: 600px; margin: auto; background: #1e293b; padding: 20px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .logo { width: 100px; margin-bottom: 10px; }
+        h1 { color: #38bdf8; font-size: 24px; }
+        .game-card { background: #334155; margin: 15px 0; padding: 15px; border-radius: 15px; display: flex; align-items: center; justify-content: space-between; border: 1px solid #475569; }
+        .game-info { display: flex; align-items: center; }
+        .game-icon { width: 50px; height: 50px; border-radius: 10px; margin-right: 15px; }
+        .install-btn { background: #38bdf8; color: #0f172a; border: none; padding: 10px 20px; border-radius: 10px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .install-btn:hover { background: #0ea5e9; transform: scale(1.05); }
+        .footer { margin-top: 20px; font-size: 12px; color: #94a3b8; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png" alt="Gaming Logo" class="logo">
+    <h1>Game Hub Center</h1>
+    <p>Select a game to start downloading</p>
+
+    <div class="game-card">
+        <div class="game-info">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Roblox_player_icon_black.svg" class="game-icon" alt="Roblox">
+            <div style="text-align: left;">
+                <div style="font-weight: bold;">Roblox Mod</div>
+                <div style="font-size: 12px; color: #94a3b8;">Unlimited Robux</div>
+            </div>
+        </div>
+        <button class="install-btn" onclick="call_locker();">Install Now</button>
+    </div>
+
+    <div class="game-card">
+        <div class="game-info">
+            <img src="https://images.clothesdesign.top/66/83/89/3/6683893c52a36.jpg" class="game-icon" alt="Valorant">
+            <div style="text-align: left;">
+                <div style="font-weight: bold;">Valorant Mobile</div>
+                <div style="font-size: 12px; color: #94a3b8;">Beta Access</div>
+            </div>
+        </div>
+        <button class="install-btn" onclick="call_locker();">Install Now</button>
+    </div>
+
+    <div class="game-card">
+        <div class="game-info">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Grand_Theft_Auto_V_logo.svg" class="game-icon" alt="GTA V">
+            <div style="text-align: left;">
+                <div style="font-weight: bold;">GTA V Mobile</div>
+                <div style="font-size: 12px; color: #94a3b8;">Full Game Apk</div>
+            </div>
+        </div>
+        <button class="install-btn" onclick="call_locker();">Install Now</button>
+    </div>
+
+    <div class="footer">
+        © 2026 Gaming Secure Terminal. All rights reserved.
+    </div>
+</div>
+
+</body>
+</html>
